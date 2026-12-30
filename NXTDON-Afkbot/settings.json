@@ -1,7 +1,7 @@
 {
-  "name": "I_a_robo",
+  "name": "AFK Bot",
   "bot-account": {
-    "username": "ROBOT01",
+    "username": "BOT01",
     "password": "",
     "type": "offline"
   },
